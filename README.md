@@ -1,0 +1,1 @@
+# Ex_pipeline_extra-o_de_texto_das_imagens
